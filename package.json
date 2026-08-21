@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "@amcharts/amcharts3-angular": "^3.0.5",
-    "@amcharts/amcharts4": "^4.10.38"
+    "@amcharts/amcharts4": "^4.10.38",
+    "axios": "1.13.4"
   }
 }
